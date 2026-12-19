@@ -1,0 +1,17 @@
+# Used by "python -m robotpy sync" and "python -m robotpy deploy"
+
+[tool.robotpy]
+robotpy_version = "2026.2.2"
+
+components = [
+    "apriltag",
+    "commands2",
+]
+
+requires = [
+    "phoenix6==26.3.1",
+]
+
+[tool.robotpy.pyfrc]
+# CTRE's library needs a few seconds to set up all the simulated motors
+init_timeout = 15
